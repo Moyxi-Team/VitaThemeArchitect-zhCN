@@ -1,5 +1,11 @@
 # Vita Theme Architect 中文启动器 (zh-CN)
 
+## 下载
+
+[VitaThemeArchitect-zhCN.exe（Releases）](https://github.com/Moyxi-Team/VitaThemeArchitect-zhCN/releases/latest)
+
+
+
 **Based on VitaTheme Architect by Slyfalco — https://github.com/Slyfalco/Vita-Theme-Architect**
 
 给 [VitaTheme Architect](https://github.com/Slyfalco/Vita-Theme-Architect) v4.0 用的外挂式中文化启动器。
