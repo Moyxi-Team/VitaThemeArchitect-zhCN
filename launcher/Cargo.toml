@@ -1,0 +1,14 @@
+[package]
+name = "vta_zh_launcher"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "VitaThemeArchitect-ZH"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+strip = "symbols"
